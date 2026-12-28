@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="mailto:sharukh.g.velupillai@gmail.com"><img src="https://img.shields.io/badge/Email-sharukh.g.velupillai%40gmail.com-blue?style=flat-square&logo=gmail" alt="Email" /></a>
-
+  <a href="https://sharukhgv.itch.io/"><img src="https://img.shields.io/badge/itch.io-sharukhgv-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="itch.io" /></a>
 </p>
 
 ---
@@ -26,6 +26,24 @@
       <br/><br/>
       <a href="https://telescope-market.netlify.app/">
         <img src="https://img.shields.io/badge/Visit%20Site-Live-blue?style=for-the-badge" alt="Visit Telescope Market" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <strong>✨ Glowfly Goes Home</strong><br/>
+      A Game Boy Color-style game about light pollution. Guide a lost firefly from the inner city to the dark forest across nine levels based on the Bortle scale. Made with GB Studio.
+      <br/><br/>
+      <a href="https://sharukhgv.itch.io/glowfly-goes-home">
+        <img src="https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play Glowfly Goes Home on itch.io" />
+      </a>
+    </td>
+    <td width="50%">
+      <strong>🌲 Ancient Giants</strong><br/>
+      A Game Boy Color-style game about the world's giant trees. Play as a small walking tree, gather seeds from six real giants, and replant them in poisoned lands.
+      <br/><br/>
+      <a href="https://sharukhgv.itch.io/ancient-giants">
+        <img src="https://img.shields.io/badge/Play%20on-itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="Play Ancient Giants on itch.io" />
       </a>
     </td>
   </tr>
